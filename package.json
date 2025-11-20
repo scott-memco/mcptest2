@@ -1,0 +1,20 @@
+{
+  "name": "demo-project",
+  "version": "1.0.0",
+  "description": "E-commerce admin application",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "node packages/app/server.js",
+    "dev": "nodemon packages/app/server.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.1"
+  }
+}
+
+

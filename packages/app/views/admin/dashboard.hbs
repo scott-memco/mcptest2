@@ -1,0 +1,26 @@
+<div class="dashboard">
+    <h1>Admin Dashboard</h1>
+    <p>Welcome, {{admin.role}}!</p>
+    
+    <div class="actions">
+        <h2>Product Management</h2>
+        <form action="/api/admin/add-product" method="POST" class="product-form">
+            <input type="hidden" name="token" value="{{admin.token}}">
+            <div class="form-group">
+                <label for="name">Product Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="price">Price</label>
+                <input type="number" id="price" name="price" step="0.01" required>
+            </div>
+            <div class="form-group">
+                <label for="description">Description</label>
+                <textarea id="description" name="description"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Add Product</button>
+        </form>
+    </div>
+</div>
+
+
